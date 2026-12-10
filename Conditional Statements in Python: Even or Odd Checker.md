@@ -15,8 +15,10 @@ To write a Python program to check whether the given number is **even** or **odd
 <img width="411" height="187" alt="{01E2B879-D96A-446C-9C71-E26D74AD572D}" src="https://github.com/user-attachments/assets/67aa0288-d4e9-4967-b302-acbac09bd085" />
 
 ## Output
-<img width="218" height="51" alt="{95661D8E-842B-4BDD-B4DD-E2E47CBFD8EA}"
-<img width="202" height="43" alt="{7B52F29B-08F8-4538-B713-B841AEAA0A4E}" 
+
+<img width="258" height="75" alt="{3C9209F2-94E0-4C29-BF33-28AF2C17DB6E}" src="https://github.com/user-attachments/assets/97b66354-8f93-4ad5-9161-dc190ae7789b" />
+<img width="240" height="82" alt="{435A2C9B-5DC3-4E00-8787-BFF1BF84FC78}" src="https://github.com/user-attachments/assets/83370754-f059-4e80-9a36-081b11d18dc7" />
+
 
 
 ## Result
