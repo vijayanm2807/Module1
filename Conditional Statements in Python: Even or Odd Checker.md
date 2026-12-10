@@ -19,6 +19,7 @@ if a % 2 == 0:
 else:
     print("ODD")
 
+   
 ## Output
 Enter a number: 24
 EVEN
