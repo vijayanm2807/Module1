@@ -22,3 +22,4 @@ To write a Python program that evaluates and prints the results of boolean and a
 <img width="162" height="163" alt="{18CACE00-BDD0-434B-9AF9-60E44A7115F6}" src="https://github.com/user-attachments/assets/590cb73f-f52f-419c-a8db-f9f40a6d848b" />
 
 ## Result
+Thus, to write a python program that evaluates and prints the results of boolean and arithmetic expressions involving True and False is compiled and the output is verified successfully.
